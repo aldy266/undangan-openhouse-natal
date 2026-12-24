@@ -7,7 +7,7 @@
   let guest = (params.get("to") || "").trim().slice(0, 40);
   if (!guest) guest = "Tamu Terhormat";
   $("guestName").textContent = guest;
-  $("greet").textContent = "Halo, " + guest + "!";
+  if ($("greet")) $("greet").textContent = "Halo, " + guest + "!";
 
   /* ---------- Teks dari CONFIG ---------- */
   document.title = "Undangan " + CONFIG.eventTitle + " - " + CONFIG.hostName;

@@ -385,7 +385,7 @@ h1, h2, h3 {
   max-width: 720px;
 }
 .hero .big {
-  font-size: clamp(2.65rem, 9.5vw, 4.9rem);
+  font-size: clamp(2.3rem, 8vw, 4.4rem);
   margin: 0;
 }
 .host-block {
