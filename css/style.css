@@ -267,8 +267,8 @@ h1, h2, h3 {
   animation: fadeIn 1s ease both;
 }
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to   { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 
 /* ---------- HERO (Langit Malam + Bulan + Santa + Pohon Natal pas 1 layar) ---------- */
@@ -344,32 +344,38 @@ h1, h2, h3 {
     0 0 75px rgba(255, 230, 165, 0.25);
 }
 
-/* Jalur langit atas khusus Sinterklas terbang (bebas tabrakan teks) */
+/* Ruang langit atas pada hero */
 .sky-lane {
   position: relative;
   width: 100%;
-  height: clamp(108px, 19vh, 165px);
+  height: clamp(84px, 15vh, 145px);
   flex-shrink: 0;
-  z-index: 2;
   pointer-events: none;
-  overflow: visible;
 }
-.santa {
+
+/* Lapisan Sinterklas terbang bebas mengikuti scroll */
+.santa-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.96;
+  transition: opacity 0.65s ease;
+}
+.santa-stage.scrolled {
+  opacity: 0.42;
+}
+.santa-flyer {
   position: absolute;
-  top: 14px;
-  left: 104%;
-  width: clamp(235px, 38vw, 390px);
+  top: 0;
+  left: 0;
+  width: clamp(175px, 34vw, 340px);
   height: auto;
-  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
-  animation: fly 20s linear infinite 0.8s, bob 2.6s ease-in-out infinite alternate;
-}
-@keyframes fly {
-  0%        { transform: translateX(0); }
-  74%, 100% { transform: translateX(calc(-100vw - 140%)); }
-}
-@keyframes bob {
-  from { margin-top: -8px; }
-  to   { margin-top: 10px; }
+  visibility: hidden;
+  will-change: transform;
+  transform-origin: center center;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.48));
 }
 
 .hero-content {
@@ -879,8 +885,8 @@ h1, h2, h3 {
   .photo-row .photo-frame { padding: 5px; border-radius: 13px; }
   .photo-frame img { border-radius: 9px; }
   .photo-row .photo-frame img { border-radius: 8px; }
-  .sky-lane { height: clamp(92px, 16vh, 130px); }
-  .santa { width: clamp(210px, 66vw, 310px); }
+  .sky-lane { height: clamp(72px, 13vh, 112px); }
+  .santa-flyer { width: clamp(155px, 46vw, 225px); }
 }
 
 /* HP layar sangat kecil (320px - 380px, misalnya iPhone SE / Android kompak) */
@@ -891,6 +897,7 @@ h1, h2, h3 {
   .hero .big { font-size: 2.35rem; }
   .script-sm { font-size: 2rem; }
   .tree-mini { width: 34px; }
+  .santa-flyer { width: 145px; }
   .btn { padding: 0.82rem 1.55rem; font-size: 0.8rem; }
   .music-btn { width: 46px; height: 46px; font-size: 1.2rem; }
 }
@@ -900,13 +907,12 @@ h1, h2, h3 {
   .tree-cover { width: 76px; }
   .cover-card { padding: 1.25rem 1.35rem; }
   .guest-name { margin-bottom: 0.95rem; }
-  .sky-lane { height: 86px; }
-  .santa { width: clamp(190px, 32vw, 280px); top: 6px; }
+  .sky-lane { height: 68px; }
+  .santa-flyer { width: clamp(150px, 26vw, 240px); }
   .hero .big { font-size: clamp(2.2rem, 7vw, 3.6rem); }
   .tree-big { height: clamp(120px, 24vh, 175px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .santa { left: 50%; margin-left: -170px; }
 }

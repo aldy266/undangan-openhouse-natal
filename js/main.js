@@ -88,6 +88,7 @@
     $("invitation").hidden = false;
     document.body.classList.remove("locked");
     window.scrollTo(0, 0);
+    if (typeof SantaFlight !== "undefined") SantaFlight.start();
     NatalMusic.start();
     syncMusicBtn();
   });
