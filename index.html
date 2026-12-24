@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Undangan Natal — Open House Bpk Pardi &amp; Ibu Marjana</title>
+  <meta name="description" content="Undangan Open House Bpk Pardi &amp; Ibu Marjana (Kebun Lemon). Jumat, 25 Desember 2026." />
+  <meta name="theme-color" content="#3a070f" />
+
+  <!-- Logo / Favicon Pohon Natal di tab browser & HP -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+
+  <!-- Preview kartu saat link dibagikan via WhatsApp / media sosial -->
+  <!-- Catatan: Setelah deploy (mis. Netlify), tambahkan https://DOMAIN-ANDA/ di depan og:image agar WhatsApp selalu memuat gambarnya -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Undangan Natal" />
+  <meta property="og:title" content="Undangan Natal" />
+  <meta property="og:description" content="Undangan Open House Bpk Pardi &amp; Ibu Marjana (Kebun Lemon) — Jumat, 25 Desember 2026" />
+  <meta property="og:image" content="assets/images/og-undangan.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Undangan Natal" />
+  <meta name="twitter:description" content="Undangan Open House Bpk Pardi &amp; Ibu Marjana (Kebun Lemon)" />
+  <meta name="twitter:image" content="assets/images/og-undangan.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- ===================== SPRITE ILUSTRASI (pohon, Sinterklas, hiasan) ===================== -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bf"/><stop offset=".5" stop-color="#e0bb62"/><stop offset="1" stop-color="#a97c1f"/></linearGradient>
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3fae78"/><stop offset=".5" stop-color="#1b7a4b"/><stop offset="1" stop-color="#0d4a2d"/></linearGradient>
+      <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5630"/><stop offset="1" stop-color="#4a2a12"/></linearGradient>
+      <linearGradient id="redG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e83a4c"/><stop offset="1" stop-color="#8f1424"/></linearGradient>
+      <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c28b52"/><stop offset="1" stop-color="#704521"/></linearGradient>
+      <linearGradient id="sack" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4aa6e"/><stop offset="1" stop-color="#8a6234"/></linearGradient>
+      <radialGradient id="bRed" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff9aa5"/><stop offset=".45" stop-color="#d42a3b"/><stop offset="1" stop-color="#7d0f1e"/></radialGradient>
+      <radialGradient id="bGold" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff6cf"/><stop offset=".45" stop-color="#e0bb62"/><stop offset="1" stop-color="#8a6414"/></radialGradient>
+      <radialGradient id="bIvory" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#efe3c8"/><stop offset="1" stop-color="#b9a47a"/></radialGradient>
+      <radialGradient id="snowG" cx=".5" cy=".25" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bccce6"/></radialGradient>
+      <radialGradient id="starGlow"><stop offset="0" stop-color="#ffe896" stop-opacity=".92"/><stop offset=".55" stop-color="#ffd56b" stop-opacity=".35"/><stop offset="1" stop-color="#ffe58a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="noseGlow"><stop offset="0" stop-color="#ff5e5e" stop-opacity="1"/><stop offset=".45" stop-color="#ff2020" stop-opacity=".55"/><stop offset="1" stop-color="#ff2020" stop-opacity="0"/></radialGradient>
+      <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="rhalf"><rect x="100" y="0" width="300" height="300"/></clipPath>
+      <pattern id="needles" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 L4.5 0 M4.5 9 L9 0" stroke="#000" stroke-opacity=".13" stroke-width="1"/></pattern>
+
+      <path id="tierA" d="M100 24 L148 96 Q136 106 124 96 Q112 106 100 96 Q88 106 76 96 Q64 106 52 96 Z"/>
+      <path id="tierB" d="M100 60 L164 156 Q148 168 132 156 Q116 168 100 156 Q84 168 68 156 Q52 168 36 156 Z"/>
+      <path id="tierC" d="M100 110 L182 226 Q161 240 141 226 Q121 240 100 226 Q80 240 59 226 Q39 240 18 226 Z"/>
+      <path id="sp" d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6Z" fill="#ffe9a3"/>
+    </defs>
+
+    <!-- Hiasan sudut -->
+    <symbol id="corner" viewBox="0 0 40 40">
+      <path d="M3 37 V13 Q3 3 13 3 H37" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M9 37 V17 Q9 9 17 9 H37" fill="none" stroke="url(#gold)" stroke-width=".9" stroke-linecap="round"/>
+      <circle cx="13" cy="13" r="2.6" fill="url(#gold)"/>
+    </symbol>
+
+    <!-- Pembatas ornamen -->
+    <symbol id="divider" viewBox="0 0 220 20">
+      <path d="M4 10 H88 M132 10 H216" stroke="#e0bb62" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M110 1 L117 10 L110 19 L103 10 Z" fill="url(#gold)"/>
+      <circle cx="94" cy="10" r="2" fill="#e0bb62"/><circle cx="126" cy="10" r="2" fill="#e0bb62"/>
+    </symbol>
+
+    <!-- Bola gantung -->
+    <symbol id="baubleR" viewBox="0 0 44 92">
+      <path d="M22 0 V38" stroke="#d9b45a" stroke-width="1.2"/>
+      <rect x="16.5" y="35" width="11" height="8" rx="2" fill="url(#gold)"/>
+      <circle cx="22" cy="66" r="22" fill="url(#bRed)"/>
+      <path d="M1 64 Q22 76 43 64" fill="none" stroke="url(#gold)" stroke-width="2.4"/>
+      <ellipse cx="14" cy="55" rx="5" ry="8" fill="#fff" opacity=".4" transform="rotate(25 14 55)"/>
+    </symbol>
+    <symbol id="baubleG" viewBox="0 0 44 92">
+      <path d="M22 0 V38" stroke="#d9b45a" stroke-width="1.2"/>
+      <rect x="16.5" y="35" width="11" height="8" rx="2" fill="url(#gold)"/>
+      <circle cx="22" cy="66" r="22" fill="url(#bGold)"/>
+      <path d="M1 64 Q22 76 43 64" fill="none" stroke="#a02033" stroke-width="2.4"/>
+      <ellipse cx="14" cy="55" rx="5" ry="8" fill="#fff" opacity=".5" transform="rotate(25 14 55)"/>
+    </symbol>
+
+    <!-- ===================== POHON NATAL (ruang ekstra di atas agar cahaya bintang tidak terpotong) ===================== -->
+    <symbol id="tree" viewBox="-16 -24 232 332">
+      <ellipse cx="100" cy="282" rx="96" ry="13" fill="url(#snowG)"/>
+      <rect x="88" y="222" width="24" height="46" rx="3" fill="url(#trunk)"/>
+
+      <use href="#tierC" fill="url(#leaf)"/>
+      <g clip-path="url(#rhalf)"><use href="#tierC" fill="#000" opacity=".24"/></g>
+      <use href="#tierC" fill="url(#needles)"/>
+      <path d="M182 226 Q161 240 141 226 Q121 240 100 226 Q80 240 59 226 Q39 240 18 226" fill="none" stroke="#eaf6ff" stroke-width="3" stroke-dasharray=".1 6" stroke-linecap="round"/>
+
+      <use href="#tierB" fill="url(#leaf)"/>
+      <g clip-path="url(#rhalf)"><use href="#tierB" fill="#000" opacity=".24"/></g>
+      <use href="#tierB" fill="url(#needles)"/>
+      <path d="M164 156 Q148 168 132 156 Q116 168 100 156 Q84 168 68 156 Q52 168 36 156" fill="none" stroke="#eaf6ff" stroke-width="3" stroke-dasharray=".1 6" stroke-linecap="round"/>
+
+      <use href="#tierA" fill="url(#leaf)"/>
+      <g clip-path="url(#rhalf)"><use href="#tierA" fill="#000" opacity=".24"/></g>
+      <use href="#tierA" fill="url(#needles)"/>
+      <path d="M148 96 Q136 106 124 96 Q112 106 100 96 Q88 106 76 96 Q64 106 52 96" fill="none" stroke="#eaf6ff" stroke-width="3" stroke-dasharray=".1 6" stroke-linecap="round"/>
+
+      <!-- tali emas -->
+      <path d="M33 206 Q100 238 167 206" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 140 Q100 164 150 140" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M66 80 Q100 98 134 80" fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- bola -->
+      <g>
+        <circle cx="88" cy="70" r="6" fill="url(#bRed)"/><circle cx="117" cy="76" r="5.5" fill="url(#bGold)"/>
+        <circle cx="84" cy="116" r="7" fill="url(#bRed)"/><circle cx="124" cy="126" r="7" fill="url(#bGold)"/>
+        <circle cx="66" cy="146" r="6.5" fill="url(#bIvory)"/><circle cx="138" cy="146" r="6.5" fill="url(#bRed)"/>
+        <circle cx="60" cy="196" r="8" fill="url(#bRed)"/><circle cx="106" cy="176" r="8" fill="url(#bGold)"/>
+        <circle cx="146" cy="200" r="8" fill="url(#bRed)"/><circle cx="84" cy="216" r="7" fill="url(#bIvory)"/>
+        <circle cx="128" cy="219" r="7" fill="url(#bGold)"/><circle cx="100" cy="132" r="6" fill="url(#bRed)"/>
+        <g fill="#fff" opacity=".7">
+          <circle cx="86" cy="68" r="1.6"/><circle cx="82" cy="114" r="2"/><circle cx="122" cy="124" r="2"/>
+          <circle cx="58" cy="194" r="2.4"/><circle cx="104" cy="174" r="2.4"/><circle cx="144" cy="198" r="2.4"/>
+        </g>
+      </g>
+
+      <!-- lampu -->
+      <g filter="url(#glow)">
+        <circle cx="83" cy="87" r="2.6" fill="#ffd95a"><animate attributeName="opacity" values=".3;1;.3" dur="1.8s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle cx="100" cy="90" r="2.6" fill="#ff5a6a"><animate attributeName="opacity" values=".3;1;.3" dur="1.5s" begin=".4s" repeatCount="indefinite"/></circle>
+        <circle cx="117" cy="87" r="2.6" fill="#8fd4ff"><animate attributeName="opacity" values=".3;1;.3" dur="2s" begin=".9s" repeatCount="indefinite"/></circle>
+        <circle cx="70" cy="148" r="2.8" fill="#ff5a6a"><animate attributeName="opacity" values=".3;1;.3" dur="1.7s" begin=".2s" repeatCount="indefinite"/></circle>
+        <circle cx="100" cy="152" r="2.8" fill="#ffd95a"><animate attributeName="opacity" values=".3;1;.3" dur="1.4s" begin=".7s" repeatCount="indefinite"/></circle>
+        <circle cx="130" cy="148" r="2.8" fill="#8fd4ff"><animate attributeName="opacity" values=".3;1;.3" dur="1.9s" begin="1.1s" repeatCount="indefinite"/></circle>
+        <circle cx="53" cy="214" r="3" fill="#ffd95a"><animate attributeName="opacity" values=".3;1;.3" dur="1.6s" begin=".3s" repeatCount="indefinite"/></circle>
+        <circle cx="80" cy="221" r="3" fill="#8fd4ff"><animate attributeName="opacity" values=".3;1;.3" dur="2.1s" begin=".6s" repeatCount="indefinite"/></circle>
+        <circle cx="100" cy="222" r="3" fill="#ff5a6a"><animate attributeName="opacity" values=".3;1;.3" dur="1.5s" begin="1s" repeatCount="indefinite"/></circle>
+        <circle cx="120" cy="221" r="3" fill="#ffd95a"><animate attributeName="opacity" values=".3;1;.3" dur="1.8s" begin=".1s" repeatCount="indefinite"/></circle>
+        <circle cx="147" cy="214" r="3" fill="#ff5a6a"><animate attributeName="opacity" values=".3;1;.3" dur="1.7s" begin=".8s" repeatCount="indefinite"/></circle>
+        <circle cx="74" cy="170" r="2.6" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="1.3s" begin=".5s" repeatCount="indefinite"/></circle>
+        <circle cx="138" cy="176" r="2.6" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="1.6s" begin=".2s" repeatCount="indefinite"/></circle>
+        <circle cx="96" cy="108" r="2.4" fill="#ffd95a"><animate attributeName="opacity" values=".3;1;.3" dur="1.9s" begin=".6s" repeatCount="indefinite"/></circle>
+      </g>
+
+      <!-- bintang utuh (tidak terpotong) -->
+      <circle cx="100" cy="16" r="28" fill="url(#starGlow)"><animate attributeName="r" values="23;30;23" dur="2.4s" repeatCount="indefinite"/></circle>
+      <polygon points="100,0 104.2,10.8 115.6,11.6 106.8,19 109.6,30.2 100,24 90.4,30.2 93.2,19 84.4,11.6 95.8,10.8" fill="url(#gold)" stroke="#fff5cc" stroke-width=".9" stroke-linejoin="round"/>
+
+      <!-- hadiah -->
+      <g>
+        <rect x="26" y="254" width="36" height="28" rx="2" fill="url(#redG)"/>
+        <rect x="41" y="254" width="6" height="28" fill="url(#gold)"/><rect x="26" y="264" width="36" height="5" fill="url(#gold)"/>
+        <path d="M44 254 Q36 244 32 250 Q34 256 44 254 Z M44 254 Q52 244 56 250 Q54 256 44 254 Z" fill="url(#gold)"/>
+        <rect x="140" y="246" width="38" height="36" rx="2" fill="#1b7a4b"/>
+        <rect x="156" y="246" width="6" height="36" fill="url(#gold)"/><rect x="140" y="258" width="38" height="5" fill="url(#gold)"/>
+        <path d="M159 246 Q150 235 145 241 Q148 248 159 246 Z M159 246 Q168 235 173 241 Q170 248 159 246 Z" fill="url(#gold)"/>
+        <rect x="66" y="264" width="26" height="18" rx="2" fill="url(#bGold)"/>
+        <rect x="76" y="264" width="5" height="18" fill="#c02a3a"/><rect x="66" y="270" width="26" height="4" fill="#c02a3a"/>
+        <rect x="112" y="266" width="22" height="16" rx="2" fill="url(#bIvory)"/>
+        <rect x="121" y="266" width="4" height="16" fill="#c02a3a"/>
+      </g>
+    </symbol>
+
+    <!-- ===================== RUSA ===================== -->
+    <symbol id="deer" viewBox="-12 -18 162 138">
+      <!-- kaki belakang (sisi jauh) -->
+      <path d="M62 66 L48 88 L46 101" fill="none" stroke="#5a3616" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M92 68 L106 90 L102 103" fill="none" stroke="#5a3616" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="46" cy="102" r="3" fill="#24140a"/><circle cx="102" cy="104" r="3" fill="#24140a"/>
+      <!-- badan & leher -->
+      <ellipse cx="80" cy="54" rx="39" ry="18" fill="url(#fur)"/>
+      <ellipse cx="82" cy="66" rx="28" ry="5.5" fill="#e9d5b3" opacity=".55"/>
+      <ellipse cx="50" cy="56" rx="11.5" ry="11.5" fill="#ead7b6" opacity=".85"/>
+      <path d="M46 46 Q36 36 30 24 L44 18 Q52 34 62 42 Z" fill="url(#fur)"/>
+      <ellipse cx="118" cy="47" rx="5" ry="4" fill="#fff"/>
+      <!-- kaki depan (sisi dekat) -->
+      <path d="M56 66 L38 86 L30 98" fill="none" stroke="#8b5a2b" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M102 66 L120 80 L131 93" fill="none" stroke="#8b5a2b" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="30" cy="99" r="3" fill="#24140a"/><circle cx="131" cy="94" r="3" fill="#24140a"/>
+      <!-- kepala & hidung merah menyala -->
+      <ellipse cx="27" cy="24" rx="14" ry="9" fill="#9a6634" transform="rotate(-18 27 24)"/>
+      <ellipse cx="14" cy="30" rx="7" ry="5.5" fill="#7a4a26"/>
+      <circle cx="9" cy="31" r="10" fill="url(#noseGlow)"/>
+      <circle cx="9" cy="31" r="3.8" fill="#ff2a2a"/><circle cx="8" cy="30" r="1.2" fill="#fff"/>
+      <circle cx="25" cy="21" r="2" fill="#140a04"/><circle cx="25.7" cy="20.3" r=".7" fill="#fff"/>
+      <ellipse cx="37" cy="17" rx="3" ry="7.5" fill="#8b5a2b" transform="rotate(35 37 17)"/>
+      <!-- tanduk -->
+      <g fill="none" stroke="#e4cfa9" stroke-width="2.6" stroke-linecap="round">
+        <path d="M30 14 Q22 2 27 -8 M25 4 L16 -1 M26.5 -3 L33 -8 M23.5 8 L14 8"/>
+        <path d="M36 14 Q40 2 47 -7 M41.5 1 L50 -1 M44 -4 L42 -9"/>
+      </g>
+      <!-- kalung lonceng -->
+      <path d="M52 36 Q58 56 54 72" fill="none" stroke="#b3202f" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="55" cy="66" r="3" fill="url(#gold)"/><circle cx="53" cy="50" r="2.6" fill="url(#gold)"/>
+    </symbol>
+
+    <!-- ===================== SINTERKLAS + KERETA + RUSA (ruang ekstra agar tidak terpotong) ===================== -->
+    <symbol id="santa" viewBox="-12 -10 596 205">
+      <!-- jejak kilau emas -->
+      <path d="M498 124 Q534 114 568 92" fill="none" stroke="#f6e2a4" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <path d="M496 140 Q536 134 574 116" fill="none" stroke="#e0bb62" stroke-opacity=".38" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+      <use href="#sp" transform="translate(514 114) scale(1.25)"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/></use>
+      <use href="#sp" transform="translate(534 94) scale(.9)"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" begin=".3s" repeatCount="indefinite"/></use>
+      <use href="#sp" transform="translate(554 120) scale(1.1)"><animate attributeName="opacity" values=".2;1;.2" dur="1.1s" begin=".6s" repeatCount="indefinite"/></use>
+      <use href="#sp" transform="translate(528 144) scale(.8)"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" begin=".2s" repeatCount="indefinite"/></use>
+      <use href="#sp" transform="translate(566 96) scale(.75)"><animate attributeName="opacity" values=".2;1;.2" dur="1.3s" begin=".9s" repeatCount="indefinite"/></use>
+
+      <!-- dua rusa -->
+      <use href="#deer" x="112" y="42" width="162" height="138" opacity=".94"/>
+      <use href="#deer" x="-2" y="52" width="162" height="138"/>
+
+      <!-- tali kekang emas yang terhubung rapi ke tangan Sinterklas -->
+      <path d="M236 112 L272 118 M124 122 L174 122" stroke="#d9b45a" stroke-width="2" fill="none" opacity=".85"/>
+      <path d="M366 94 Q220 74 58 96" stroke="#f2d68a" stroke-width="1.6" fill="none" opacity=".9"/>
+      <path d="M366 94 Q280 82 172 86" stroke="#f2d68a" stroke-width="1.4" fill="none" opacity=".8"/>
+
+      <!-- karung hadiah -->
+      <ellipse cx="468" cy="92" rx="30" ry="32" fill="url(#sack)"/>
+      <rect x="448" y="44" width="18" height="18" rx="2" fill="#2f8f5b"/><rect x="455" y="44" width="4" height="18" fill="url(#gold)"/>
+      <rect x="468" y="38" width="16" height="22" rx="2" fill="#d4212f"/><rect x="474" y="38" width="4" height="22" fill="url(#gold)"/>
+      <path d="M452 66 Q468 58 484 66" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Sinterklas -->
+      <ellipse cx="412" cy="98" rx="26" ry="31" fill="url(#redG)"/>
+      <path d="M393 80 Q389 100 395 122" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/>
+      <rect x="387" y="108" width="50" height="8.5" fill="#1a1a1a"/>
+      <rect x="391" y="106" width="11" height="12.5" rx="1.5" fill="url(#gold)"/><rect x="394" y="109" width="5" height="6.5" fill="#1a1a1a"/>
+      <!-- kepala & jenggot -->
+      <circle cx="414" cy="54" r="16.5" fill="#f6cfae"/>
+      <path d="M397 60 Q389 86 410 102 Q436 94 431 62 Q420 75 408 70 Q402 66 397 60 Z" fill="#fff"/>
+      <path d="M408 78 Q410 89 414 96 M420 74 Q423 85 423 92" fill="none" stroke="#d3d9e4" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="399" cy="59" r="3.8" fill="#eba08c"/>
+      <circle cx="406" cy="62" r="3.4" fill="#f08f92" opacity=".55"/>
+      <ellipse cx="406" cy="52" rx="1.8" ry="2.2" fill="#1c120c"/>
+      <path d="M401 47 Q406 44 411 47" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M396 61 Q400 70 410 66 Q404 60 396 61 Z M410 66 Q420 68 428 62 Q420 58 410 62 Z" fill="#fff" stroke="#e1e5ee" stroke-width=".8"/>
+      <!-- topi -->
+      <path d="M396 43 Q397 12 424 14 Q447 16 460 36 Q450 31 438 33 Q430 35 428 42 Z" fill="url(#redG)"/>
+      <rect x="393" y="34" width="39" height="10.5" rx="5.2" fill="#fff" stroke="#e1e5ee" stroke-width=".8"/>
+      <circle cx="461" cy="36" r="7" fill="#fff"/>
+      <!-- lengan memegang tali kekang -->
+      <path d="M398 84 Q382 86 368 94" fill="none" stroke="#c0273a" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="372" cy="92" r="6.2" fill="#fff"/>
+      <circle cx="364" cy="95" r="5.6" fill="#2a1515"/>
+
+      <!-- kereta -->
+      <path d="M262 100 Q262 150 300 150 L450 150 Q490 150 492 96 L470 96 Q468 126 446 130 L306 130 Q288 130 286 100 Z" fill="url(#redG)"/>
+      <path d="M262 100 Q262 150 300 150 L450 150 Q490 150 492 96" fill="none" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M262 100 Q258 86 272 84" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M320 142 Q350 128 380 142 T440 142" fill="none" stroke="#f6e2a4" stroke-width="2" stroke-linecap="round"/>
+      <path d="M252 142 Q244 142 244 152 Q246 168 266 168 L466 168 Q494 168 496 146" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M290 150 V168 M440 150 V168" stroke="url(#gold)" stroke-width="4"/>
+    </symbol>
+  </svg>
+
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- ===================== COVER ===================== -->
+  <section id="cover" class="cover">
+    <svg class="hang h1" viewBox="0 0 44 92" aria-hidden="true"><use href="#baubleR" width="44" height="92"/></svg>
+    <svg class="hang h2" viewBox="0 0 44 92" aria-hidden="true"><use href="#baubleG" width="44" height="92"/></svg>
+    <svg class="hang h3" viewBox="0 0 44 92" aria-hidden="true"><use href="#baubleG" width="44" height="92"/></svg>
+    <svg class="hang h4" viewBox="0 0 44 92" aria-hidden="true"><use href="#baubleR" width="44" height="92"/></svg>
+
+    <div class="cover-card">
+      <svg class="corner tl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+      <svg class="corner tr" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+      <svg class="corner bl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+      <svg class="corner br" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+
+      <svg class="tree-cover" viewBox="-16 -24 232 332" aria-hidden="true"><use href="#tree" x="-16" y="-24" width="232" height="332"/></svg>
+      <p class="eyebrow">Undangan Open House</p>
+      <h1 class="foil">Natal 2026</h1>
+      <svg class="divider" viewBox="0 0 220 20" aria-hidden="true"><use href="#divider" width="220" height="20"/></svg>
+      <p class="cover-to">Kepada Yth.</p>
+      <p class="guest-name" id="guestName">Tamu Terhormat</p>
+      <button id="openBtn" class="btn btn-gold" type="button">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- ===================== ISI UNDANGAN ===================== -->
+  <main id="invitation" class="invitation" hidden>
+
+    <button id="musicBtn" class="music-btn" type="button" aria-label="Putar atau jeda musik" title="Musik">&#127925;</button>
+
+    <header class="hero">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="moon" aria-hidden="true"></div>
+
+      <!-- Jalur langit khusus Sinterklas terbang (bebas tabrakan) -->
+      <div class="sky-lane" aria-hidden="true">
+        <svg class="santa" viewBox="-12 -10 596 205"><use href="#santa" x="-12" y="-10" width="596" height="205"/></svg>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Anda diundang ke</p>
+        <h1 class="foil big" id="eventTitle">Open House Natal 2026</h1>
+        <p class="host-line"> <strong id="hostName">Bpk Pardi &amp; Ibu Marjana</strong> <span class="host-loc"></span></p>
+        <p class="greet" id="greet">Halo, Tamu Terhormat!</p>
+      </div>
+
+      <div class="tree-wrap">
+        <svg class="tree-big" viewBox="-16 -24 232 332" aria-hidden="true"><use href="#tree" x="-16" y="-24" width="232" height="332"/></svg>
+      </div>
+      <a href="#detail" class="scroll-down" aria-label="Gulir ke bawah">&#8964;</a>
+    </header>
+
+    <div class="content">
+      <section id="detail" class="card">
+        <svg class="corner tl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner tr" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner bl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner br" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+
+        <p class="eyebrow dark">Undangan</p>
+        <h2 class="card-title">Open House Natal</h2>
+        <svg class="divider" viewBox="0 0 220 20" aria-hidden="true"><use href="#divider" width="220" height="20"/></svg>
+        <p class="lead" id="invText"></p>
+
+        <div class="event">
+          <div class="date-badge">
+            <div class="mon" id="dMonYear">Desember 2026</div>
+            <div class="day" id="dDay">25</div>
+            <div class="dow" id="dDow">Jumat</div>
+          </div>
+          <div class="venue">
+            <span class="pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2C8 2 5 5 5 9c0 5.5 7 13 7 13s7-7.5 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#fff"/></svg>
+            </span>
+            <small>Bertempat di</small>
+            <strong id="dPlace">-</strong>
+            <p id="dAddress" class="address" hidden></p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a id="mapBtn" class="btn btn-red" href="#" target="_blank" rel="noopener noreferrer" hidden>Lihat Lokasi</a>
+        </div>
+      </section>
+
+      <!-- Bingkai Foto Keluarga -->
+      <section id="familySection" class="photo-card">
+        <svg class="corner tl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner tr" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner bl" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+        <svg class="corner br" viewBox="0 0 40 40" aria-hidden="true"><use href="#corner" width="40" height="40"/></svg>
+
+        <p class="eyebrow">Salam Hangat</p>
+        <svg class="divider" viewBox="0 0 220 20" aria-hidden="true"><use href="#divider" width="220" height="20"/></svg>
+
+        <figure class="photo-figure">
+          <div class="photo-frame">
+            <img id="familyImg" alt="Foto Keluarga Bpk Pardi &amp; Ibu Marjana" hidden />
+            <div id="photoEmpty" class="photo-empty">
+              <span class="photo-icon" aria-hidden="true">&#128247;</span>
+              <p>Foto Keluarga</p>
+              <small>Taruh foto Anda di <code>assets/images/keluarga.jpg</code></small>
+            </div>
+          </div>
+          <figcaption id="familyCaption" class="photo-caption"></figcaption>
+        </figure>
+      </section>
+
+      <footer class="closing">
+        <div class="closing-row">
+          <svg class="tree-mini" viewBox="-16 -24 232 332" aria-hidden="true"><use href="#tree" x="-16" y="-24" width="232" height="332"/></svg>
+          <div class="closing-head">
+            <p class="foil script-sm">Selamat Natal</p>
+            <svg class="divider" viewBox="0 0 220 20" aria-hidden="true"><use href="#divider" width="220" height="20"/></svg>
+          </div>
+          <svg class="tree-mini" viewBox="-16 -24 232 332" aria-hidden="true"><use href="#tree" x="-16" y="-24" width="232" height="332"/></svg>
+        </div>
+        <p id="closingMsg" class="closing-msg"></p>
+        <p class="sign">Hormat kami<br /><strong id="signHost">Bpk Pardi &amp; Ibu Marjana</strong></p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
