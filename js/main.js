@@ -38,25 +38,41 @@
     mapBtn.parentElement.hidden = true;
   }
 
-  /* ---------- Foto Keluarga ---------- */
+  /* ---------- Galeri Foto Keluarga ---------- */
   const familySection = $("familySection");
-  const familyImg = $("familyImg");
-  const photoEmpty = $("photoEmpty");
+  const photoGallery = $("photoGallery");
   const familyCaption = $("familyCaption");
+  const photos = Array.isArray(CONFIG.familyPhotos)
+    ? CONFIG.familyPhotos.filter(Boolean)
+    : (CONFIG.familyPhoto ? [CONFIG.familyPhoto] : []);
 
-  if (!CONFIG.familyPhoto) {
+  if (!photos.length) {
     familySection.hidden = true;
   } else {
     familyCaption.textContent = CONFIG.familyCaption || "";
-    familyImg.addEventListener("load", function () {
-      familyImg.hidden = false;
-      photoEmpty.hidden = true;
-    });
-    familyImg.addEventListener("error", function () {
-      familyImg.hidden = true;
-      photoEmpty.hidden = false;
-    });
-    familyImg.src = CONFIG.familyPhoto;
+    function makeFrame(src, alt) {
+      const frame = document.createElement("div");
+      frame.className = "photo-frame";
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = alt;
+      img.loading = "lazy";
+      frame.appendChild(img);
+      return frame;
+    }
+
+    // Foto pertama tampil penuh di atas
+    photoGallery.appendChild(makeFrame(photos[0], "Foto Keluarga " + CONFIG.hostName));
+
+    // Foto tambahan tampil rapi 2 kolom sejajar di bawahnya (tanpa tumpang tindih)
+    if (photos.length > 1) {
+      const row = document.createElement("div");
+      row.className = "photo-row";
+      photos.slice(1).forEach(function (src, idx) {
+        row.appendChild(makeFrame(src, "Foto Keluarga " + CONFIG.hostName + " (" + (idx + 2) + ")"));
+      });
+      photoGallery.appendChild(row);
+    }
   }
 
   /* ---------- Buka undangan + musik ---------- */

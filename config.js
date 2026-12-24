@@ -16,9 +16,12 @@ const CONFIG = {
   // >>> ISI <<< link Google Maps (kosongkan "" jika belum ada, tombol otomatis disembunyikan)
   mapsLink: "",
 
-  // Foto keluarga: taruh file foto di folder assets/images/ (contoh: keluarga.jpg)
-  // Kosongkan ("") jika tidak ingin menampilkan bingkai foto.
-  familyPhoto: "assets/images/keluarga.jpg",
+  // Foto keluarga (foto pertama tampil besar di atas, foto 2 & 3 berdampingan rapi di bawahnya)
+  familyPhotos: [
+    "assets/images/keluarga.jpg",
+    "assets/images/keluarga-2.jpg",
+    "assets/images/keluarga-3.jpg"
+  ],
   familyCaption: "Keluarga Bpk Pardi & Ibu Marjana",
 
   // Musik latar:
