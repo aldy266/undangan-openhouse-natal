@@ -10,7 +10,7 @@ const CONFIG = {
   eventDate: "2026-12-25",
 
   // Tempat acara
-  venueName: "Kediaman Bpk Pardi & Ibu Marjana",
+  venueName: "Bpk Pardi & Ibu Marjana",
   // >>> ISI <<< alamat lengkap (kosongkan "" jika belum ada, baris alamat otomatis disembunyikan)
   venueAddress: "(Kebun Lemon)",
   // >>> ISI <<< link Google Maps (kosongkan "" jika belum ada, tombol otomatis disembunyikan)

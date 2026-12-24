@@ -382,23 +382,71 @@ h1, h2, h3 {
   font-size: clamp(2.65rem, 9.5vw, 4.9rem);
   margin: 0;
 }
-.host-line {
-  font-size: clamp(1.02rem, 3vw, 1.2rem);
-  color: #f7ebda;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
-  margin-top: -0.15rem;
+.host-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  margin-top: 0.1rem;
 }
-.host-line strong {
-  color: var(--gold-light);
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.55em;
+.host-label {
+  font-family: "Cinzel", serif;
+  font-size: 0.72rem;
   font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(250, 233, 176, 0.85);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+.host-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.45rem, 5.2vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--gold-light);
+  text-wrap: balance;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
 }
 .host-loc {
-  color: #ffe999;
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  margin-top: 0.22rem;
+  padding: 0.24rem 1.05rem;
+  border-radius: 999px;
+  border: 1.2px solid rgba(255, 224, 128, 0.85);
+  background: linear-gradient(135deg, rgba(122, 16, 35, 0.88), rgba(48, 5, 13, 0.92));
+  color: #fff0a8;
   font-weight: 700;
+  font-size: clamp(0.88rem, 2.8vw, 1rem);
+  letter-spacing: 0.06em;
   white-space: nowrap;
-  text-shadow: 0 0 14px rgba(255, 224, 120, 0.6), 0 2px 8px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 0 10px rgba(255, 224, 120, 0.65);
+  animation: locPulse 2.6s ease-in-out infinite;
+}
+.host-loc::after,
+.venue .address::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 20%, rgba(255, 245, 195, 0.48) 50%, transparent 80%);
+  transform: translateX(-140%);
+  animation: locSweep 3.4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes locPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 10px rgba(255, 215, 100, 0.35), 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 22px rgba(255, 224, 120, 0.72), 0 4px 16px rgba(0, 0, 0, 0.45);
+  }
+}
+@keyframes locSweep {
+  0%, 35%  { transform: translateX(-140%); }
+  75%, 100% { transform: translateX(140%); }
 }
 
 .greet {
@@ -489,24 +537,26 @@ h1, h2, h3 {
   margin-top: 0.25rem;
 }
 
+.letter {
+  max-width: 50ch;
+  margin: 0 auto 2rem;
+  padding: 0 0.4rem;
+  text-align: left;
+}
 .salutation {
   font-family: "Cormorant Garamond", serif;
   font-style: italic;
   font-weight: 700;
-  font-size: clamp(1.38rem, 4.4vw, 1.68rem);
+  font-size: clamp(1.38rem, 4.4vw, 1.65rem);
   color: var(--ruby);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.3rem;
 }
-
 .lead {
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(1.18rem, 3.6vw, 1.38rem);
+  font-size: clamp(1.16rem, 3.6vw, 1.36rem);
   font-weight: 600;
   line-height: 1.7;
   color: var(--ink);
-  max-width: 52ch;
-  margin: 0 auto 2rem;
-  padding: 0 0.4rem;
 }
 
 /* Blok Tanggal + Tempat */
@@ -592,24 +642,27 @@ h1, h2, h3 {
 }
 .venue strong {
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(1.55rem, 5vw, 1.95rem);
+  font-size: clamp(1.45rem, 4.6vw, 1.85rem);
   font-weight: 700;
   line-height: 1.25;
   color: var(--ruby);
+  text-wrap: balance;
 }
 .venue .address {
+  position: relative;
+  overflow: hidden;
   display: inline-block;
   font-size: 0.96rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #ffe999;
+  letter-spacing: 0.05em;
+  color: #fff0a8;
   background: linear-gradient(135deg, #751022 0%, #3d0610 100%);
   border: 1.2px solid var(--gold);
   border-radius: 999px;
-  padding: 0.28rem 1rem;
+  padding: 0.28rem 1.05rem;
   margin-top: 0.45rem;
-  box-shadow: 0 4px 12px rgba(77, 8, 21, 0.25);
-  text-shadow: 0 0 10px rgba(255, 224, 120, 0.35);
+  text-shadow: 0 0 10px rgba(255, 224, 120, 0.45);
+  animation: locPulse 2.6s ease-in-out infinite;
 }
 
 .actions {
