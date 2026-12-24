@@ -395,9 +395,10 @@ h1, h2, h3 {
   font-weight: 700;
 }
 .host-loc {
-  color: #f7ebda;
-  font-weight: 600;
+  color: #ffe999;
+  font-weight: 700;
   white-space: nowrap;
+  text-shadow: 0 0 14px rgba(255, 224, 120, 0.6), 0 2px 8px rgba(0, 0, 0, 0.85);
 }
 
 .greet {
@@ -486,6 +487,15 @@ h1, h2, h3 {
   font-weight: 700;
   line-height: 1.2;
   margin-top: 0.25rem;
+}
+
+.salutation {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.38rem, 4.4vw, 1.68rem);
+  color: var(--ruby);
+  margin-bottom: 0.35rem;
 }
 
 .lead {
@@ -588,10 +598,18 @@ h1, h2, h3 {
   color: var(--ruby);
 }
 .venue .address {
-  font-size: 0.94rem;
-  color: var(--ink-soft);
-  margin-top: 0.2rem;
-  max-width: 34ch;
+  display: inline-block;
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffe999;
+  background: linear-gradient(135deg, #751022 0%, #3d0610 100%);
+  border: 1.2px solid var(--gold);
+  border-radius: 999px;
+  padding: 0.28rem 1rem;
+  margin-top: 0.45rem;
+  box-shadow: 0 4px 12px rgba(77, 8, 21, 0.25);
+  text-shadow: 0 0 10px rgba(255, 224, 120, 0.35);
 }
 
 .actions {
