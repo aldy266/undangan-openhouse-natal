@@ -378,6 +378,76 @@ h1, h2, h3 {
   filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.48));
 }
 
+/* Lapisan Kado Jatuh & Ucapan Bintang */
+.gift-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 125;
+  pointer-events: none;
+  overflow: hidden;
+  transition: opacity 0.5s ease;
+}
+.gift-layer.scrolled { opacity: 0.72; }
+
+.gift-drop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: clamp(30px, 6.5vw, 40px);
+  height: clamp(34px, 7.2vw, 44px);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 8px rgba(255, 224, 128, 0.35));
+}
+.gift-drop svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.gift-spark {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  background: radial-gradient(circle, #fff8d6 0%, #f5c95c 45%, transparent 72%);
+  border-radius: 50%;
+  animation: sparkBurst 0.75s ease-out forwards;
+}
+@keyframes sparkBurst {
+  0%   { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--sx)), calc(-50% + var(--sy))) scale(0.2); }
+}
+
+.gift-wish {
+  position: absolute;
+  pointer-events: none;
+  white-space: nowrap;
+  padding: 0.34rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 224, 128, 0.85);
+  background: linear-gradient(135deg, rgba(112, 14, 32, 0.92), rgba(40, 5, 12, 0.95));
+  color: #fff3c2;
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(0.95rem, 3vw, 1.12rem);
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), 0 0 14px rgba(255, 224, 128, 0.35);
+  animation: wishFloat 1.85s ease-out forwards;
+}
+@keyframes wishFloat {
+  0%   { opacity: 0; transform: translate(-50%, 6px) scale(0.85); }
+  18%  { opacity: 1; transform: translate(-50%, -8px) scale(1); }
+  75%  { opacity: 1; transform: translate(-50%, -34px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -52px) scale(0.96); }
+}
+
 .hero-content {
   position: relative;
   z-index: 3;
